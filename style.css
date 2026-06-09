@@ -38,7 +38,10 @@ form {
 .form-control input[type="checkbox"] {
     display: inline-block;
     width: auto;
-}
+}        
+
+
+
 
 button {
     background-color: #05c46b;
